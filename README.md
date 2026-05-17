@@ -1,4 +1,4 @@
-# @appneural/plugin-privacy
+# @appneural/cli-plugin-privacy
 
 plugin-privacy plugin for APPNEURAL CLI
 
